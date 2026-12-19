@@ -1,0 +1,24 @@
+# CMake build output
+build*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled artifacts
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Course handouts
+Practica1/*.pdf
+Practica2/*.pdf
+Practica4/*.pdf
+Practica5/*.pdf
+
+# IDE and editor settings
+.vscode/
+.idea/
